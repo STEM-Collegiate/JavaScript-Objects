@@ -6,10 +6,10 @@ More Generally Referred to As **Records**
 
 ## Records
 
-A **record** is a complex data type that groups related data using **key–value pairs**.
-Each key acts as an **identifier or field name**, while the value represents the associated data.
-This data structure enhances **readability, maintainability, and logical organization** of related values.
-Records are conceptually similar to **dictionaries, associative arrays, or objects**, depending on the language.
+* A **record** is a complex data type that groups related data using **key–value pairs**.
+* Each key acts as an **identifier or field name**, while the value represents the associated data.
+* This data structure enhances **readability, maintainability, and logical organization** of related values.
+* Records are conceptually similar to **dictionaries, associative arrays, or objects**, depending on the language.
 
 Example structure:
 
@@ -26,9 +26,9 @@ Example structure:
 
 ## JavaScript Objects
 
-A **JavaScript object** is a collection of **property–value pairs** that represent structured data.
-Each property is a **string or symbol**, and each value may be any valid data type, including another object.
-Objects in JavaScript are **dynamic**, allowing properties to be added, modified, or deleted at runtime.
+* A **JavaScript object** is a collection of **property–value pairs** that represent structured data.
+* Each property is a **string or symbol**, and each value may be any valid data type, including another object.
+* Objects in JavaScript are **dynamic**, allowing properties to be added, modified, or deleted at runtime.
 
 ```javascript
 // Example of a simple JavaScript object
@@ -43,9 +43,9 @@ const student = {
 
 ## Creating JavaScript Objects
 
-A JavaScript object can be created using **object literal notation** with curly braces `{}`.
-Properties are defined as **key–value pairs**, separated by commas.
-Keys must be **unique**, and values can be of any type including arrays and other objects.
+* A JavaScript object can be created using **object literal notation** with curly braces `{}`.
+* Properties are defined as **key–value pairs**, separated by commas.
+* Keys must be **unique**, and values can be of any type including arrays and other objects.
 
 ```javascript
 // Creating an object using literal notation
@@ -60,9 +60,9 @@ const car = {
 
 ## Accessing Values of a JavaScript Object
 
-Properties of an object can be accessed using **dot notation** or **bracket notation**.
-Dot notation is the most readable form, but bracket notation allows access using **variable keys** or **keys with special characters**.
-Accessing an undefined property returns the value **undefined**.
+* Properties of an object can be accessed using **dot notation** or **bracket notation**.
+* Dot notation is the most readable form, but bracket notation allows access using **variable keys** or **keys with special characters**.
+* Accessing an undefined property returns the value **undefined**.
 
 ```javascript
 const hero = {
@@ -85,9 +85,9 @@ console.log(hero[bestStat]);
 
 ## Changing Values of a JavaScript Object
 
-Object property values can be changed by **reassigning them** using the same access method.
-JavaScript allows **dynamic updates** to object properties at runtime.
-If a property exists, its value is replaced; if not, a new property may be added.
+* Object property values can be changed by **reassigning them** using the same access method.
+* JavaScript allows **dynamic updates** to object properties at runtime.
+* If a property exists, its value is replaced; if not, a new property may be added.
 
 ```javascript
 // car object
@@ -108,9 +108,9 @@ car.color = "red";
 
 ## Object Methods (Functions Inside Objects)
 
-Functions can be stored as **properties** of objects and are then called **methods**.
-Methods allow an object to **perform actions** related to its stored data.
-They can access the object’s own properties using the **this** keyword.
+* Functions can be stored as **properties** of objects and are then called **methods**.
+* Methods allow an object to **perform actions** related to its stored data.
+* They can access the object’s own properties using the **this** keyword.
 
 ```javascript
 const calculator = {
@@ -155,8 +155,8 @@ console.log(hero.applyDamage(51));
 
 ## Common Uses for JavaScript Objects
 
-Objects are widely used to represent **structured data** in web applications.
-They store and organize related information, such as **user profiles, configurations, or settings**.
+* Objects are widely used to represent **structured data** in web applications.
+* They store and organize related information, such as **user profiles, configurations, or settings**.
 
 ```javascript
 const settings = {
@@ -170,11 +170,11 @@ const settings = {
 
 ## JavaScript Objects Best Practices
 
-Use **const** to declare objects that should not be reassigned, ensuring safer code management.
-Property names should **not start with a number** and must follow valid JavaScript identifier rules when using dot notation.
-Always use **consistent naming conventions**, such as *camelCase*, for readability and maintainability.
-Avoid using **reserved keywords** as property names to prevent unexpected behavior.
-When accessing properties with **spaces or special characters**, use **bracket notation** instead of dot notation.
+* Use **const** to declare objects that should not be reassigned, ensuring safer code management.
+* Property names should **not start with a number** and must follow valid JavaScript identifier rules when using dot notation.
+* Always use **consistent naming conventions**, such as *camelCase*, for readability and maintainability.
+* Avoid using **reserved keywords** as property names to prevent unexpected behavior.
+* When accessing properties with **spaces or special characters**, use **bracket notation** instead of dot notation.
 
 ```javascript
 const goodExample = {
